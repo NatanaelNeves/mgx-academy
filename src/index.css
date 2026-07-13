@@ -1,0 +1,237 @@
+@import "tailwindcss";
+
+/* ============================================================
+   MGX ACADEMY — Design tokens (brand)
+   ============================================================ */
+@theme {
+  --color-navy-deep: #0b1a38;
+  --color-navy: #14264b;
+  --color-navy-soft: #1c3160;
+  --color-gold: #d4a23c;
+  --color-gold-bright: #e9c173;
+  --color-paper: #f6f3ec;
+  --color-paper-2: #eeeadf;
+  --color-ink: #16203a;
+  --color-muted: #5b6478;
+  --color-line: rgba(212, 162, 60, 0.45);
+
+  --font-serif: "Spectral", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --shadow-gold: 0 14px 34px -12px rgba(212, 162, 60, 0.7);
+  --shadow-card: 0 24px 50px -30px rgba(11, 26, 56, 0.45);
+  --shadow-deep: 0 40px 80px -34px rgba(0, 0, 0, 0.6);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: var(--color-paper);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+    margin: 0;
+  }
+  ::selection {
+    background: var(--color-gold);
+    color: #10213f;
+  }
+  /* gold scrollbar accent */
+  ::-webkit-scrollbar {
+    width: 11px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--color-paper-2);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #c8b889;
+    border-radius: 99px;
+    border: 3px solid var(--color-paper-2);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-gold);
+  }
+}
+
+/* ============================================================
+   Brand signature utilities
+   ============================================================ */
+
+/* diagonal pinstripe texture (dark sections) */
+.bg-pinstripe {
+  background-image: repeating-linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.035) 0 1px,
+    transparent 1px 26px
+  );
+}
+
+/* fine gold rule on top of dark sections */
+.rule-gold-top::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-gold) 30%,
+    var(--color-gold) 70%,
+    transparent
+  );
+  opacity: 0.8;
+}
+
+/* corner brackets */
+.corner {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  border-color: var(--color-gold);
+  border-style: solid;
+  border-width: 0;
+  pointer-events: none;
+}
+.corner-tl {
+  top: 12px;
+  left: 12px;
+  border-top-width: 2px;
+  border-left-width: 2px;
+}
+.corner-tr {
+  top: 12px;
+  right: 12px;
+  border-top-width: 2px;
+  border-right-width: 2px;
+}
+.corner-bl {
+  bottom: 12px;
+  left: 12px;
+  border-bottom-width: 2px;
+  border-left-width: 2px;
+}
+.corner-br {
+  bottom: 12px;
+  right: 12px;
+  border-bottom-width: 2px;
+  border-right-width: 2px;
+}
+
+.gold-text {
+  background: linear-gradient(
+    100deg,
+    var(--color-gold-bright),
+    var(--color-gold)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* shimmer sweep used on primary CTAs */
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.btn-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.55) 50%,
+    transparent 70%
+  );
+  transform: translateX(-130%);
+  transition: transform 0.7s var(--ease-out-soft);
+  z-index: 1;
+}
+.btn-shine:hover::after {
+  transform: translateX(130%);
+}
+
+/* animated aurora blob */
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(3%, -4%) scale(1.08);
+  }
+}
+.animate-drift {
+  animation: drift 14s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(212, 162, 60, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 18px rgba(212, 162, 60, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(212, 162, 60, 0);
+  }
+}
+.animate-pulse-ring {
+  animation: pulse-ring 2.4s var(--ease-out-soft) infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.animate-marquee {
+  animation: marquee 26s linear infinite;
+}
+
+/* subtle film grain for a premium print-like finish */
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-drift,
+  .animate-pulse-ring,
+  .animate-marquee {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
