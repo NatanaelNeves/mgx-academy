@@ -1,0 +1,69 @@
+<svg width="720" height="900" viewBox="0 0 720 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="90" x2="640" y2="830" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1A38"/>
+      <stop offset="0.55" stop-color="#14264B"/>
+      <stop offset="1" stop-color="#0C1C39"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="160" y1="180" x2="560" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E9C173"/>
+      <stop offset="1" stop-color="#D4A23C"/>
+    </linearGradient>
+    <filter id="blurGlow" x="-60" y="-60" width="840" height="1020" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="900" rx="28" fill="url(#bg)"/>
+  <circle cx="590" cy="220" r="180" fill="#D4A23C" fill-opacity="0.15"/>
+  <g filter="url(#blurGlow)" opacity="0.8">
+    <circle cx="530" cy="260" r="110" fill="#E9C173" fill-opacity="0.28"/>
+  </g>
+
+  <rect x="70" y="120" width="580" height="660" rx="36" stroke="#D4A23C" stroke-width="6"/>
+  <rect x="92" y="142" width="536" height="616" rx="28" fill="#0E1F3E"/>
+
+  <rect x="120" y="180" width="480" height="280" rx="24" fill="#13284F"/>
+  <rect x="138" y="198" width="444" height="244" rx="20" fill="#0B1A38" stroke="#D4A23C" stroke-opacity="0.42"/>
+
+  <g>
+    <rect x="178" y="240" width="124" height="14" rx="7" fill="#D4A23C" opacity="0.85">
+      <animate attributeName="width" values="124;180;124" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="178" y="270" width="176" height="12" rx="6" fill="#E9C173" opacity="0.7"/>
+    <rect x="178" y="296" width="148" height="12" rx="6" fill="#FFFFFF" opacity="0.45"/>
+  </g>
+
+  <g transform="translate(0 0)">
+    <circle cx="470" cy="330" r="86" fill="url(#gold)" fill-opacity="0.2"/>
+    <circle cx="470" cy="330" r="58" fill="none" stroke="#E9C173" stroke-width="4" stroke-dasharray="6 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 470 330" to="360 470 330" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="470" cy="330" r="34" fill="#D4A23C"/>
+    <circle cx="470" cy="330" r="12" fill="#FFF7E1"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;18 -12;0 0" dur="4.2s" repeatCount="indefinite"/>
+  </g>
+
+  <rect x="150" y="505" width="420" height="16" rx="8" fill="#D4A23C" fill-opacity="0.35"/>
+  <rect x="150" y="540" width="332" height="16" rx="8" fill="#E9C173" fill-opacity="0.22"/>
+  <rect x="150" y="575" width="292" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.2"/>
+
+  <g opacity="0.75">
+    <circle cx="186" cy="650" r="12" fill="#D4A23C"/>
+    <circle cx="228" cy="650" r="12" fill="#E9C173"/>
+    <circle cx="270" cy="650" r="12" fill="#D4A23C"/>
+    <circle cx="312" cy="650" r="12" fill="#E9C173"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="2.4s" repeatCount="indefinite"/>
+  </g>
+
+  <path d="M478 640C478 620 492 606 510 606H522C540 606 554 620 554 640V650H478V640Z" fill="#D4A23C"/>
+  <path d="M470 657H562V680C562 690 554 698 544 698H488C478 698 470 690 470 680V657Z" fill="#E9C173"/>
+  <circle cx="516" cy="612" r="30" fill="#F7EAC8"/>
+  <circle cx="516" cy="612" r="20" fill="#0B1A38"/>
+
+  <text x="140" y="760" fill="#F7EAC8" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">MGX Academy</text>
+  <text x="140" y="800" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="500">Construindo conhecimento para o Terceiro Setor</text>
+
+  <rect x="140" y="826" width="164" height="6" rx="3" fill="#D4A23C"/>
+  <rect x="140" y="840" width="102" height="6" rx="3" fill="#E9C173"/>
+</svg>

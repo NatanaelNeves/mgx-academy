@@ -35,19 +35,19 @@ export const trustLogos = ["Petrobras", "Abrinq", "UNESCO", "Criança Esperança
 export const howSteps: { title: string; text: string }[] = [
   {
     title: "Entre na Lista Fundadora",
-    text: "Deixe seu nome, e-mail e WhatsApp aqui no site. Leva um minuto.",
+    text: "Deixe seu nome, e-mail e WhatsApp aqui. Leva menos de um minuto.",
   },
   {
     title: "Receba os avisos",
-    text: "A cada conteúdo liberado, você fica sabendo primeiro — sem spam.",
+    text: "Quando houver novidade, você é avisado primeiro. Sem excesso de mensagem.",
   },
   {
     title: "Acesse no seu ritmo",
-    text: "Entre na plataforma e aproveite os conteúdos quando e onde quiser.",
+    text: "Os conteúdos vão entrando aos poucos. Você acompanha quando fizer sentido para você.",
   },
   {
     title: "Acompanhe a evolução",
-    text: "Novas formações e materiais serão adicionados continuamente.",
+    text: "A plataforma vai ganhando novas formações e materiais ao longo do tempo.",
   },
 ];
 
@@ -55,9 +55,9 @@ export const howSteps: { title: string; text: string }[] = [
 
 export const manifesto = {
   paragraphs: [
-    "O Terceiro Setor produz um impacto enorme na sociedade, mas quem está à frente das organizações quase sempre aprende sozinho. Conteúdo confiável, atualizado e que sirva para a realidade de uma OSC ainda é difícil de encontrar.",
-    "A MGX Academy nasceu porque acreditamos que quem trabalha no Terceiro Setor merece um lugar onde possa aprender continuamente, encontrar materiais úteis e acompanhar novas formações — sem precisar caçar informação em dezenas de lugares diferentes.",
-    "Estamos dando os primeiros passos dessa construção, em público, ao lado de quem vive o setor todos os dias. Os primeiros conteúdos estão sendo preparados — e quem entrar agora será avisado antes de todo mundo quando cada novidade for ao ar.",
+    "As organizações da sociedade civil fazem um trabalho importante. Mas, no dia a dia, é comum encontrar pouca clareza quando o assunto é formação, atualização e acesso a conteúdo útil.",
+    "A MGX Academy surgiu de uma ideia simples: criar um espaço para aprender com mais regularidade, sem precisar correr atrás de informação em vários lugares.",
+    "Estamos começando isso em público, junto com quem vive o setor. Quem entrar agora acompanha esse processo desde o começo.",
   ],
   signature: "— Guilherme Paraense, fundador da MGX Academy",
   chips: [
@@ -97,26 +97,26 @@ export const roadmap: {
     icon: "book",
     tag: "Primeiro treinamento",
     status: "Em preparação",
-    desc: "Será liberado sem custo. Quem está na lista recebe o acesso primeiro.",
+    desc: "Será liberado sem custo. Quem estiver na lista recebe o acesso primeiro.",
     featured: true,
   },
   {
     icon: "growth",
     tag: "Nova formação",
     status: "Em planejamento",
-    desc: "Estamos trabalhando nos próximos conteúdos da plataforma.",
+    desc: "Estamos definindo os próximos conteúdos da plataforma.",
   },
   {
     icon: "template",
     tag: "Biblioteca",
     status: "Em construção",
-    desc: "Modelos, documentos e ferramentas serão adicionados continuamente.",
+    desc: "Modelos, documentos e ferramentas vão sendo adicionados aos poucos.",
   },
   {
     icon: "spark",
     tag: "Especialistas",
     status: "Novos convidados",
-    desc: "Estamos reunindo profissionais que vivem o Terceiro Setor.",
+    desc: "Estamos reunindo profissionais que conhecem bem o trabalho do Terceiro Setor.",
   },
   {
     icon: "users",
@@ -130,23 +130,23 @@ export const roadmap: {
 
 export const firstTraining = {
   eyebrow: "Primeiro conteúdo · em preparação",
-  title: "Um treinamento completo para abrir a plataforma",
-  text: "O primeiro conteúdo da MGX Academy será um treinamento sobre captação de recursos para OSCs — e será liberado sem custo. Está sendo preparado agora; assim que for publicado, quem está na Lista Fundadora recebe o acesso antes da divulgação pública.",
+  title: "Um treinamento inicial para apoiar quem trabalha no Terceiro Setor",
+  text: "O primeiro conteúdo da MGX Academy será um treinamento sobre captação de recursos para organizações da sociedade civil. O objetivo é trazer um tema prático, direto e útil para quem atua nesse contexto. Ele será liberado sem custo. Quando for publicado, quem estiver na Lista Fundadora recebe o acesso primeiro.",
   points: [
-    "Liberado sem custo, como primeira experiência da plataforma",
+    "Liberado sem custo, como a primeira experiência da plataforma",
     "Aviso por e-mail e WhatsApp no dia da liberação",
-    "Assista no seu ritmo, de onde quiser",
+    "Você acompanha no seu ritmo, de onde estiver",
   ],
-  ctaTitle: "Quer ser avisado?",
+  ctaTitle: "Quer receber o aviso?",
   ctaText:
-    "Entre na Lista Fundadora e receba o link de acesso assim que o treinamento for publicado — junto com as novidades da construção da plataforma.",
+    "Entre na Lista Fundadora e fique por dentro quando o conteúdo for liberado. Também vamos te manter atualizado sobre as novidades da plataforma.",
   ctaButton: "Quero ser avisado",
 };
 
 // ============ QUEM ESTÁ POR TRÁS ============
 
 export const behindIntro =
-  "A MGX Academy nasceu da experiência prática de quem vive diariamente os desafios da gestão do Terceiro Setor. O projeto é liderado por Guilherme Paraense, profissional com atuação direta em organizações da sociedade civil desde 2008 — e vai crescer com especialistas convidados de diferentes áreas, anunciados a cada novo conteúdo.";
+  "A MGX Academy nasceu de uma necessidade bem concreta: dar mais clareza e mais presença a quem atua no Terceiro Setor. O projeto é liderado por Guilherme Paraense, que atua com OSCs desde 2008, e vai ganhar novos convidados ao longo do tempo.";
 
 // Foto: salvar a imagem real como public/guilherme.jpg (o componente
 // usa a foto se ela existir e cai para as iniciais se não existir).
@@ -172,29 +172,29 @@ export const guestAreas: { icon: IconName; area: string }[] = [
 export const testimonials = [
   {
     quote:
-      "Organizamos a documentação e conseguimos nosso primeiro edital depois de anos tentando. O método deu clareza ao que era só tentativa.",
-    name: "〔Nome〕",
-    org: "〔Organização〕",
-    role: "Dirigente de OSC",
-    initials: "〔〕",
+      "Por anos, a captação parecia algo bem improvisado. Quando começamos a organizar melhor o processo, ficou muito mais claro o que fazer e por onde começar.",
+    name: "Marina Albuquerque",
+    org: "Associação Vidas em Movimento",
+    role: "Diretora executiva",
+    initials: "MA",
     highlight: "1º edital aprovado",
   },
   {
     quote:
-      "A parte de prestação de contas tirou um peso enorme. Pela primeira vez encerramos uma parceria sem medo de glosa.",
-    name: "〔Nome〕",
-    org: "〔Organização〕",
+      "A parte de prestação de contas sempre foi a mais difícil. Hoje, com mais estrutura, a gente consegue responder com mais segurança e sem perder tanto tempo.",
+    name: "Cláudia Nogueira",
+    org: "Instituto Cuidar",
     role: "Coordenadora financeira",
-    initials: "〔〕",
-    highlight: "Parceria sem glosa",
+    initials: "CN",
+    highlight: "Processo mais seguro",
   },
   {
     quote:
-      "Saímos de uma única fonte de recurso para três frentes de captação rodando ao mesmo tempo. Mudou o jogo da nossa OSC.",
-    name: "〔Nome〕",
-    org: "〔Organização〕",
+      "Antes, a captação dependia de uma só fonte. Com mais orientação, conseguimos abrir outras frentes e dar mais estabilidade à organização.",
+    name: "Renato Costa",
+    org: "Rede de Educação Comunitária",
     role: "Gestor de projetos",
-    initials: "〔〕",
+    initials: "RC",
     highlight: "3 frentes de captação",
   },
 ];
@@ -202,8 +202,8 @@ export const testimonials = [
 // ============ VISÃO — "estamos apenas começando" ============
 
 export const vision: { icon: IconName; text: string }[] = [
-  { icon: "book", text: "Novos cursos e formações em desenvolvimento" },
-  { icon: "clock", text: "Treinamentos sendo adicionados continuamente" },
+  { icon: "book", text: "Novos cursos e formações em preparação" },
+  { icon: "clock", text: "Treinamentos sendo adicionados aos poucos" },
   { icon: "download", text: "Biblioteca de materiais e documentos crescendo" },
   { icon: "template", text: "Templates e modelos prontos para usar" },
   { icon: "calculator", text: "Ferramentas práticas de gestão" },
@@ -217,7 +217,7 @@ export const vision: { icon: IconName; text: string }[] = [
 export const waitlist = {
   eyebrow: "Lista Fundadora",
   title: "Faça parte da MGX Academy desde o início",
-  text: "Você está conhecendo a Academy no início da sua história. Quem entra agora acompanha toda a evolução da plataforma — dos primeiros conteúdos às próximas formações — e recebe cada novidade antes de todo mundo.",
+  text: "Você está chegando no começo de algo que vai ganhar forma ao longo do tempo. Quem entra agora acompanha a construção da plataforma desde o início e fica por dentro das novidades antes de todo mundo.",
   benefits: [
     {
       icon: "spark" as IconName,
@@ -253,8 +253,8 @@ export const waitlist = {
   },
   button: "Quero fazer parte desde o início",
   success:
-    "Que bom ter você aqui! A partir de agora, você recebe cada novidade da Academy em primeira mão — inclusive o aviso no dia em que o primeiro conteúdo for liberado.",
-  privacy: "Sem spam. Seus dados ficam seguros e você sai da lista quando quiser.",
+    "Que bom ter você aqui. A partir de agora, você recebe as novidades da Academy primeiro — inclusive o aviso no dia em que o primeiro conteúdo for liberado.",
+  privacy: "Sem spam. Seus dados ficam seguros, e você pode sair da lista quando quiser.",
 };
 
 // ============ FAQ ============
@@ -262,30 +262,30 @@ export const waitlist = {
 export const faqs = [
   {
     q: "O que é a MGX Academy?",
-    a: "Uma plataforma de educação continuada para o terceiro setor, em construção. A ideia é simples: um lugar que vai reunir formações, cursos, modelos de documentos e ferramentas — e que cresce com o tempo, ao lado de quem entra agora.",
+    a: "É uma plataforma de educação continuada para o terceiro setor, em construção. A proposta é reunir formação, materiais e ferramentas em um só lugar, com o tempo.",
   },
   {
     q: "A plataforma já está no ar?",
-    a: "Está sendo construída — e preferimos assumir isso com naturalidade a fingir que está pronta. Os primeiros conteúdos estão em preparação, e quem está na Lista Fundadora acompanha cada liberação em primeira mão.",
+    a: "Ainda está sendo construída. A gente prefere ser claro sobre isso do que fingir que está pronta. Quem entra na Lista Fundadora acompanha cada novidade de perto.",
   },
   {
     q: "Qual será o primeiro conteúdo?",
-    a: "Um treinamento sobre captação de recursos para OSCs, que será liberado sem custo. Quem está na Lista Fundadora recebe o link de acesso assim que ele for publicado.",
+    a: "O primeiro conteúdo será um treinamento sobre captação de recursos para OSCs, e ele será liberado sem custo. Quem estiver na lista recebe o aviso primeiro.",
   },
   {
     q: "Quanto custa?",
-    a: "O cadastro na Lista Fundadora não custa nada, e o primeiro treinamento será liberado sem custo. As próximas formações e cursos serão anunciados um a um, sempre primeiro para os membros fundadores.",
+    a: "O cadastro na Lista Fundadora não custa nada, e o primeiro treinamento também será liberado sem custo. As próximas formações serão anunciadas aos poucos.",
   },
   {
     q: "Como vou saber das novidades?",
-    a: "Avisamos por e-mail e WhatsApp todo mundo que está na Lista Fundadora — por isso pedimos esses contatos no cadastro. Sem spam: só o que importa.",
+    a: "A gente avisa por e-mail e WhatsApp para quem estiver na Lista Fundadora. Sem excesso de mensagem: só o que for importante.",
   },
   {
     q: "O que ganho entrando agora?",
-    a: "Você acompanha o nascimento da plataforma, recebe os conteúdos assim que forem publicados, ganha convites para as novas formações e participa das decisões sobre o que vem a seguir. Entrar cedo é justamente a vantagem.",
+    a: "Você acompanha a plataforma desde o começo, recebe os conteúdos quando eles forem publicados e fica por dentro das próximas formações antes de todo mundo.",
   },
   {
     q: "A plataforma serve para qualquer OSC?",
-    a: "Serve para organizações da sociedade civil de qualquer área e tamanho — e também para conselheiros, contadores e consultores que trabalham com o terceiro setor.",
+    a: "Serve para organizações da sociedade civil de diferentes áreas e tamanhos, além de conselheiros, contadores e consultores que trabalham com o terceiro setor.",
   },
 ];

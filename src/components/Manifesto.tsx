@@ -1,36 +1,44 @@
+import { useState } from "react";
 import { Reveal } from "./ui/Reveal";
 import { Eyebrow } from "./ui/Eyebrow";
 import { Icon } from "./ui/Icon";
 import { manifesto } from "../data/content";
 
 export function Manifesto() {
+  const [videoFailed, setVideoFailed] = useState(false);
   return (
     <section className="relative overflow-hidden bg-navy-deep py-20 text-white md:py-24">
       <div className="bg-pinstripe pointer-events-none absolute inset-0 opacity-50" />
       <div className="pointer-events-none absolute -right-16 top-10 h-72 w-72 rounded-full bg-gold/10 blur-[100px]" />
 
       <div className="relative mx-auto grid max-w-[1120px] grid-cols-1 items-center gap-12 px-6 lg:grid-cols-[0.85fr_1.15fr]">
-        {/* EDITAR: trocar o placeholder por uma foto real da equipe/bastidores
-            (<img src="/foto-equipe.jpg" ... /> em public/) — pessoas compram de pessoas. */}
         <Reveal direction="right">
-          <div className="relative rounded-xl border border-gold/30 bg-gradient-to-b from-[#13284f] to-[#0d1d3d] p-5 shadow-deep">
+          <div className="relative overflow-hidden rounded-[1.4rem] border border-gold/60 bg-gradient-to-b from-[#13284f] to-[#0d1d3d] p-[0.7rem] shadow-[0_0_0_1px_rgba(212,162,60,0.18),0_24px_70px_rgba(0,0,0,0.28)]">
             <span className="corner corner-tl" />
             <span className="corner corner-tr" />
             <span className="corner corner-bl" />
             <span className="corner corner-br" />
-            <div
-              className="flex aspect-[4/5] w-full flex-col items-center justify-center gap-3 rounded-lg text-white/50"
-              style={{
-                background:
-                  "repeating-linear-gradient(135deg,#0a1830 0 14px,#0c1c39 14px 28px)",
-              }}
-            >
-              <span className="flex h-14 w-14 items-center justify-center rounded-full border border-gold/40 text-gold">
-                <Icon name="handshake" size={28} />
-              </span>
-              <span className="max-w-[24ch] text-center text-[0.85rem]">
-                〔EDITAR: foto real da equipe ou dos bastidores〕
-              </span>
+            <div className="relative overflow-hidden rounded-[1rem] border border-gold/35 bg-[#0c1c39]">
+              <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_left,_rgba(233,193,115,0.16),_transparent_45%)]" />
+              {videoFailed ? (
+                <img
+                  src="/manifesto-reel.svg"
+                  alt="Animação representando a construção da MGX Academy para o Terceiro Setor"
+                  className="aspect-[4/5] w-full rounded-[1rem] object-cover"
+                />
+              ) : (
+                <video
+                  src="/REELS PARA INCLUIR.mp4"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  poster="/manifesto-reel.svg"
+                  className="aspect-[4/5] w-full rounded-[1rem] object-cover"
+                  onError={() => setVideoFailed(true)}
+                />
+              )}
             </div>
             <p className="mt-4 text-center text-[0.82rem] text-white/55">
               Bastidores do trabalho com as OSCs
