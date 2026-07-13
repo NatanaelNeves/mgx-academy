@@ -28,7 +28,7 @@ export function Manifesto() {
                 />
               ) : (
                 <video
-                  src="/REELS PARA INCLUIR.mp4"
+                  src="/manifesto-reel.mp4"
                   autoPlay
                   muted
                   loop
