@@ -155,7 +155,7 @@ export const founder = {
   name: "Guilherme Paraense",
   role: "Fundador · CRA/CE 09806",
   bio: "Administrador e bacharel em Contabilidade, com MBA em Administração Financeira (Unifor) e pós em Licitações e Contratações Públicas. Trabalha com OSCs desde 2008, é especialista na plataforma Transferegov e sócio-fundador da MGX Consultoria.",
-  photo: "public\guilherme.jpg",
+  photo: "/guilherme.jpg",
 };
 
 // Áreas que terão especialistas convidados — de forma genérica,
